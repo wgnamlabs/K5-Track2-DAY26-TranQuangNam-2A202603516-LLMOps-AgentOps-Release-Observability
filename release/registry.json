@@ -1,0 +1,65 @@
+{
+  "name": "logix-ops-triage",
+  "versions": [
+    {
+      "version": 1,
+      "digest": "sha256:417e8368e80dc27a",
+      "bundle_path": "release/bundles/v1.yaml",
+      "model": "logix-mini",
+      "commit_message": "v1 baseline production",
+      "created_at": "2026-12-12T14:33:15+00:00",
+      "langfuse_version": 1
+    },
+    {
+      "version": 2,
+      "digest": "sha256:ab7187f65fce1d85",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "Bổ sung tiêu chí P1–P3, điều kiện chuyển cấp và ví dụ giao trễ cho LogiX-VN",
+      "created_at": "2026-12-12T14:33:40+00:00",
+      "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:ed1f36cb22eec8e9",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-pro",
+      "commit_message": "Nâng model để tăng chất lượng phân loại",
+      "created_at": "2026-12-12T14:33:55+00:00",
+      "langfuse_version": 3
+    }
+  ],
+  "labels": {
+    "production": 2
+  },
+  "label_history": [
+    {
+      "label": "production",
+      "from": null,
+      "to": 1,
+      "at": "2026-12-12T14:33:17+00:00",
+      "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T14:33:47+00:00",
+      "reason": "rel-e784994c36: gate PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T14:34:03+00:00",
+      "reason": "rel-7888873908: emergency-promotion-v1: Dien tap yeu cau khan cua Sales trong lab, chap nhan tam thoi chi phi va do tre tang de do anh huong (INC-2601)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T14:34:08+00:00",
+      "reason": "rollback: Khoi phuc v2 vi p95 va chi phi hotfix vuot policy gate-v1 (INC-2601)"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+2026-12-12 21:32 GMT+7 - First live CP1 run
+Langfuse client is authenticated and ready.
+Gemini returned 429 RESOURCE_EXHAUSTED.
+Quota metric: generativelanguage.googleapis.com/generate_content_free_tier_requests
+Quota reported by Gemini: 5 requests per minute per project per model (Free Tier).
+The first run completed Examples 1-3 before the API refused a request.
+
+2026-12-12 21:33:47 GMT+7 - Live CP1 retry with at least 13 seconds between Gemini requests
+All four examples completed with the same project and configured model.
+Scored trace_id: fa6b512252ecc0b9ab7adba6e4e1f1a9
+Langfuse dashboard showed user-feedback = 1.00 and comment "The answer was helpful."

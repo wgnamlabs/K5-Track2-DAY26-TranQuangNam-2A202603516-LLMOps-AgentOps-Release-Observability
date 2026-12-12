@@ -1,0 +1,2 @@
+Đã rollback: production -> v2 (release rel-1310f5280d)
+CLI elapsed (includes process startup and Langfuse label sync) = 2497 ms
